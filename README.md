@@ -231,6 +231,46 @@ curl -X GET http://localhost:8080/api/trpg/health
 - 60초 타임아웃으로 AI 응답 대기
 - Connection pooling 적용
 
+## 📂 Git 리포지토리 연결
+
+### 원격 리포지토리 설정
+```bash
+# 원격 리포지토리 추가
+git remote add origin https://github.com/DungeonTalk/Python-Spring.git
+
+# 원격 리포지토리 확인
+git remote -v
+
+# 첫 푸시 (업스트림 설정)
+git push -u origin main
+```
+
+### 기존 프로젝트를 GitHub에 연결하는 방법
+1. **GitHub에서 새 리포지토리 생성** (README, .gitignore, 라이선스 없이)
+2. **로컬에서 Git 초기화** (이미 완료됨)
+3. **원격 리포지토리 연결**:
+   ```bash
+   git remote add origin https://github.com/DungeonTalk/Python-Spring.git
+   ```
+4. **첫 커밋 및 푸시**:
+   ```bash
+   git add .
+   git commit -m "feat: 초기 TRPG 챗봇 시스템 구현"
+   git push -u origin main
+   ```
+
+### 일반적인 Git 워크플로우
+```bash
+# 변경사항 스테이징
+git add .
+
+# 커밋 (한국어 메시지 사용)
+git commit -m "feat: 새로운 기능 추가"
+
+# 원격 리포지토리에 푸시
+git push origin main
+```
+
 ## 🤝 기여하기
 
 1. 이슈 확인 및 생성
